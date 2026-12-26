@@ -1,6 +1,7 @@
 #include <stdio.h>
 int main()
 {
+<<<<<<< Updated upstream
     int answer, score = 0;
 
     char *Question
@@ -18,3 +19,9 @@ int main()
         {"A. DataBase Manager System", "B. Database Management Security", "C. Database Management System", "D. Database Micro Series"}
         {"A. Dario Amedei", "B. Sam Altman", "C. Jensen Huang", "D. Bill Gates"}
     };
+=======
+    int quiz, score = 0;
+
+    printf
+}
+>>>>>>> Stashed changes
