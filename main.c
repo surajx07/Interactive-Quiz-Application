@@ -17,5 +17,5 @@ struct Question {
 
 struct Question quiz[TOTAL] = {
     {"C Programming", "Who developed C language?",
-     {"Dennis Ritchie", "James Gosling",
-      "Bjarne Stroustrup", "Guido van Rossum"}, 'A'},
+     {"Dennis Ritchie", "Bill Gates",
+      "Bjarne Stroustrup", "Mr Beast"}, 'A'},
