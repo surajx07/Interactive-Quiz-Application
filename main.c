@@ -1,21 +1,20 @@
 #include <stdio.h>
-#include <string.h>
-#include <stdlib.h>
-#include <time.h>
-#include <sys/select.h>
-#include <unistd.h>
+int main()
+{
+    int answer, score = 0;
 
-#define TOTAL 10
-#define TIME_LIMIT 50
-
-struct Question {
-    char category[30];
-    char question[200];
-    char options[4][100];
-    char answer;
-};
-
-struct Question quiz[TOTAL] = {
-    {"C Programming", "Who developed C language?",
-     {"Dennis Ritchie", "Bill Gates",
-      "Bjarne Stroustrup", "Mr Beast"}, 'A'},
+    char *Question
+    {
+        "Who developed Anthropic Company?",
+        "Full form of API is",
+        "Main purpose of Operating system is",
+        "Full form of DBMS is",
+        "Who is the Founder of OpenAI?",
+    };
+    char *Options[][4] {
+        {"A. Sam Altman", "B. Elon Musk", "C. Dario Amedei", "Daniela Amodei"}
+        {"A. Application Programming Interface", "B. Application Price Intergration", "C. Application Programming Integration", "D. All of these"}
+        {"A. Libraries", "B. Management", "C. Software", "D. Website"}
+        {"A. DataBase Manager System", "B. Database Management Security", "C. Database Management System", "D. Database Micro Series"}
+        {"A. Dario Amedei", "B. Sam Altman", "C. Jensen Huang", "D. Bill Gates"}
+    };
