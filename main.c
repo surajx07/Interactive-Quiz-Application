@@ -1,27 +1,67 @@
 #include <stdio.h>
 int main()
 {
-<<<<<<< Updated upstream
-    int answer, score = 0;
+    char answer;
+    int score = 0;
 
-    char *Question
+    char *Questions[] =
+        {
+            "Who developed Anthropic Company?",
+            "What is the full form of API?",
+            "What does the GPT in ChatGPT stand for?",
+    };
+
+    char *Options[][4] =
+        {
+            {"Sam Altman", "Elon Musk", "Dario Amodei", "Daniela Amodei"},
+            {"Application Programming Interface", "Application Price Intergration", "Application Programming Integration", "All of these"},
+            {"Generative Program Transformer", "Generative Pre-trained Transformer", "Generative Polite Technology", "Generative Prepration Trainer"}};
+
+    char correct[] = {'c', 'a', 'b'};
+
+    printf("<<< INTERACTIVE QUIZ APPLICATION >>>\n");
+
+    for (int i = 0; i < 3; i++)
     {
-        "Who developed Anthropic Company?",
-        "Full form of API is",
-        "Main purpose of Operating system is",
-        "Full form of DBMS is",
-        "Who is the Founder of OpenAI?",
-    };
-    char *Options[][4] {
-        {"A. Sam Altman", "B. Elon Musk", "C. Dario Amedei", "Daniela Amodei"}
-        {"A. Application Programming Interface", "B. Application Price Intergration", "C. Application Programming Integration", "D. All of these"}
-        {"A. Libraries", "B. Management", "C. Software", "D. Website"}
-        {"A. DataBase Manager System", "B. Database Management Security", "C. Database Management System", "D. Database Micro Series"}
-        {"A. Dario Amedei", "B. Sam Altman", "C. Jensen Huang", "D. Bill Gates"}
-    };
-=======
-    int quiz, score = 0;
+        printf("\n%d. %s\n", i + 1, Questions[i]);
+        for (int j = 0; j < 4; j++)
+        {
+            printf("(%c) %s\n", 'a' + j, Options[i][j]);
+        }
 
-    printf
+        printf("*Enter Answer* (a-d): ");
+        scanf(" %c", &answer);
+        if (answer == correct[i])
+        {
+            printf("Correct!\n");
+            score++;
+        }
+        else if (answer >= 'a' && answer <= 'd')
+        {
+            printf("Wrong!\n");
+            printf("Correct Option : %s\n", Options[i][correct[i] - 'a']);
+        }
+        else
+        {
+            printf("Invalid Option! :/\n");
+        }
+    }
+
+    printf("\n<<< RESULT >>>\n");
+
+    printf("\n*Total Question* : 3\n");
+    printf("<_> Correct Answers : %d\n", score);
+    printf("=> Wrong Answers : %d\n", 3 - score);
+    printf("----- Here's the Final Result : %d/3\n", score);
+
+    if (score == 3)
+    {
+        printf("\nBrilliant!!\n");
+    }
+    else
+    {
+        printf("\nKeep Grinding...\n");
+    }
+
+    return 0;
 }
->>>>>>> Stashed changes
