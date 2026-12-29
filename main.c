@@ -34,28 +34,27 @@ int main()
         
         switch(answer)
         {
-            case a:
-            case b:
-            case c:
-            case d:
+            case 'a':
+            case 'b':
+            case 'c':
+            case 'd':
 
-        if (answer == correct[i])
-        {
-            printf("Correct!\n");
-            score++;
+                if (answer == correct[i])
+                {
+                    printf("Correct!\n");
+                    score++;
+                    break;
+                }
+                else
+                {
+                    printf("Wrong!\n");
+                    printf("Correct Option : %s\n", Options[i][correct[i] - 'a']);
+                    break;
+                }
+                default:
+                    printf("Invalid Option! :/\n");
         }
-        else (answer >= 'a' && answer <= 'd')
-        {
-            printf("Wrong!\n");
-            printf("Correct Option : %s\n", Options[i][correct[i] - 'a']);
-        }
-        default:
-        {
-            printf("Invalid Option! :/\n");
-        }
-        break;
     }
-
     printf("\n<<< RESULT >>>\n");
 
     printf("\n*Total Question* : 3\n");
