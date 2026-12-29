@@ -31,20 +31,29 @@ int main()
 
         printf("*Enter Answer* (a-d): ");
         scanf(" %c", &answer);
+        
+        switch(answer)
+        {
+            case a:
+            case b:
+            case c:
+            case d:
+
         if (answer == correct[i])
         {
             printf("Correct!\n");
             score++;
         }
-        else if (answer >= 'a' && answer <= 'd')
+        else (answer >= 'a' && answer <= 'd')
         {
             printf("Wrong!\n");
             printf("Correct Option : %s\n", Options[i][correct[i] - 'a']);
         }
-        else
+        default:
         {
             printf("Invalid Option! :/\n");
         }
+        break;
     }
 
     printf("\n<<< RESULT >>>\n");
