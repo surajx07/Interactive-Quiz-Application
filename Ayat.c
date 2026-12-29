@@ -6,7 +6,7 @@ int main() {
     char answer;
     char correctAnswer = 'B';
 
-    printf("Welcome to the Quiz Game!\n");
+    printf("INTERACTIVE QUIZ APPLICATION!\n");
 
     printf("\nQuestion 1: What is the capital of India?\n");
 
