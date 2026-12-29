@@ -10,10 +10,10 @@ int main() {
 
     printf("\nQuestion 1: What is the capital of India?\n");
 
-    printf("A) Madrid\n");
-    printf("B) Paris\n");
-    printf("C) New Delhi\n");
-    printf("D) Berlin\n");
+    printf("A) Mumbai\n");
+    printf("B) New Delhi\n");
+    printf("C) Patna\n");
+    printf("D) Bhopal\n");
 
     printf("\nYour answer: ");
     scanf(" %c", &answer);
