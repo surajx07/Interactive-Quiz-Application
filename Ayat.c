@@ -8,11 +8,11 @@ int main() {
 
     printf("Welcome to the Quiz Game!\n");
 
-    printf("\nQuestion 1: What is the capital of France?\n");
+    printf("\nQuestion 1: What is the capital of India?\n");
 
     printf("A) Madrid\n");
     printf("B) Paris\n");
-    printf("C) Rome\n");
+    printf("C) New Delhi\n");
     printf("D) Berlin\n");
 
     printf("\nYour answer: ");
